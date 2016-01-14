@@ -21,6 +21,8 @@ myFunc('hello', 'world', 'hi');
 
 > It's automatically created for you inside every function you make or call and 'holds' all the arguments you sent to your function.
 
+> It's array-like which means, you can access it like arrays with bracket notation, and it has a length property but it does not have any methods.
+
 >```js
 myFunc('hello', 'world', 'hi');
 // inside myFunc()
