@@ -20,7 +20,7 @@ myFunc('hello', 'world', 'hi');
 
  That's where we use the Arguments Object.
 
- It's automatically created for you inside every function you make or call and 'holds' all the arguments you sent to your function.
+ It's automatically created for you inside every function you call and 'holds' all the arguments you sent to your function.
 
  It's array-like which means, you can access it like arrays with bracket notation, and it has a length property but it does not have any methods.
 
@@ -56,3 +56,26 @@ arguments[1] is 'world'
 arguments[2] is 'hi'
 arguments.length is 3
 ```
+
+***
+
+### But watch out!
+Since it is automatically created for you, **it is different for every function, including every functions inside your functions (e.g. using array methods like map or filter).**,
+
+```js
+function myFunc() { // no named arguments
+  // arguments[0] is 'hello'
+  // arguments[1] is 'world'
+
+  function insideFunc() { // another function inside myFunc
+    // arguments[0] is not 'hello'
+    // arguments[1] is not 'world'
+  }
+
+  array.filter(function(currVal, index) {
+    // arguments[0] is not 'hello' but currVal
+    // argumetns[1] is not 'world' but index
+  }
+}
+
+myFunc('hello', 'world');
