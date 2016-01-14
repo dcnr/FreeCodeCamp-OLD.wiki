@@ -29,6 +29,7 @@ myFunc('hello', 'world', 'hi');
 arguments[0] is 'hello'
 arguments[1] is 'world'
 arguments[2] is 'hi'
+arguments.length is 3
 // additionally
 arg1 is 'hello'
 arg2 is 'world'
