@@ -74,7 +74,7 @@ function myFunc() { // no named arguments
 
   array.filter(function(currVal, index) {
     // arguments[0] is not 'hello' but currVal
-    // argumetns[1] is not 'world' but index
+    // arguments[1] is not 'world' but index
   }
 }
 
