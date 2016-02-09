@@ -1,0 +1,78 @@
+Objects are just a collection of key(or property)/value pairs.
+
+```js
+var myObj = {
+  key : "value",
+};
+```
+And there are two ways to access the values.
+
+1. Using dot `.`
+2. Using bracket `[]`
+
+The `.` dot is used for when you know the key or property name.
+
+```js
+var agent = {
+  firstName: "Jason",
+  lastName: "Bourne"
+};
+
+agent.firstName; // "Jason"
+agent.lastName;  // "Bourne"
+```
+There are two ways to use the `[]` for accessing object property. Using the same object:
+
+```js
+var agent = {
+  firstName: "Jason",
+  lastName: "Bourne"
+};
+```
+The first one is like the dot `.` notation
+
+```js
+agent["firstName"]; // "Jason"
+```
+Note how the property name is in `""`. `"firstName"` is used as string literal.
+
+The second method is to use the `[]` with a variable.
+
+```js
+var property = "lastName";
+agent[property]; // "Bourne"
+
+property = "firstName";
+agent[property]; // "Jason"
+```
+Note that there are no `""` around `property`. This signifies that `property` is a variable and its "contents" will be used as the property name look up in your object.
+
+Since you can nest objects, you can also access them the same way.
+
+```js
+var backpack = {
+  food: {
+    fruits: ['Apple', 'Persimmon', 'Gooseberry'],
+    candies: ['Nougat', 'Gum', 'Toffee']
+  },
+  clothes: [
+    'Shirt',
+    'Pants',
+    {
+      Underpants: ['Boxers', 'Briefs', 'Thongs']
+    }
+  ]
+};
+
+/* dot notation */
+backpack.food.candies[2]; // "Toffee"
+
+/* bracket with string literal */
+backpack["clothes"][2]["Underpants"][2]; // "Thongs"
+
+/* bracket with variables */
+var item = "food";
+var type = "fruits";
+
+backpack[item][type]; // ['Apple', 'Persimmon', 'Gooseberry']
+```
