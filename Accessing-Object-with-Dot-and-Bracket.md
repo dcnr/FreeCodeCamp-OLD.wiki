@@ -75,4 +75,9 @@ var item = "food";
 var type = "fruits";
 
 backpack[item][type]; // ['Apple', 'Persimmon', 'Gooseberry']
+
+item = "clothes";
+type = "Underpants";
+
+backpack[item][2][type]; // ['Boxers', 'Briefs', 'Thongs']
 ```
