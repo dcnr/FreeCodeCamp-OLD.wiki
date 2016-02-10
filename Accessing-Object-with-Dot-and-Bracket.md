@@ -32,7 +32,8 @@ var agent = {
   lastName: "Bourne"
 };
 ```
-The first one is like the dot `.` notation
+##### Using Brackets
+1. The first one is like the dot `.` notation
 
 ```js
 // to get Jason
@@ -40,7 +41,7 @@ var result = agent["firstName"]; // result is now Jason
 ```
 Note how the property name is in `""`. `"firstName"` is used as string literal, and is the same as `agent.firstName`.
 
-The second method is to use the `[]` with a variable.
+2. The second method is to use the `[]` with a variable.
 
 ```js
 var property = "lastName";
