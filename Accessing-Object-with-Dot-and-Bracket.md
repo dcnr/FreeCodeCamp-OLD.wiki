@@ -25,6 +25,8 @@ var result = agent.firstName; // result is now Jason
 // to get Bourne
 var result = agent.lastName;  // result is now Bourne
 ```
+
+### Using Brackets
 There are two ways to use the `[]` for accessing object property. Using the same object:
 
 ```js
@@ -33,7 +35,7 @@ var agent = {
   lastName: "Bourne"
 };
 ```
-### Using Brackets
+
 ###### First method
 The first one is like the dot `.` notation
 
