@@ -18,8 +18,8 @@ var agent = {
   lastName: "Bourne"
 };
 
-agent.firstName; // "Jason"
-agent.lastName;  // "Bourne"
+agent.firstName; // we get "Jason"
+agent.lastName;  // we get "Bourne"
 ```
 There are two ways to use the `[]` for accessing object property. Using the same object:
 
@@ -32,20 +32,20 @@ var agent = {
 The first one is like the dot `.` notation
 
 ```js
-agent["firstName"]; // "Jason"
+agent["firstName"]; // we get "Jason"
 ```
-Note how the property name is in `""`. `"firstName"` is used as string literal.
+Note how the property name is in `""`. `"firstName"` is used as string literal, and is the same as `agent.firstName`.
 
 The second method is to use the `[]` with a variable.
 
 ```js
 var property = "lastName";
-agent[property]; // "Bourne"
+agent[property]; // we get "Bourne"
 
 property = "firstName";
-agent[property]; // "Jason"
+agent[property]; // we get "Jason"
 ```
-Note that there are no `""` around `property`. This signifies that `property` is a variable and its "contents" will be used as the property name look up in your object.
+Note that there are no `""` around `property`. This signifies that `property` is a variable and its "contents" will be used as the property name to look up in your object.
 
 ### A Little More Complex Structure
 Since you can nest objects, you can also access them the same way.
