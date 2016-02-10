@@ -47,6 +47,7 @@ agent[property]; // "Jason"
 ```
 Note that there are no `""` around `property`. This signifies that `property` is a variable and its "contents" will be used as the property name look up in your object.
 
+### A Little More Complex Structure
 Since you can nest objects, you can also access them the same way.
 
 ```js
