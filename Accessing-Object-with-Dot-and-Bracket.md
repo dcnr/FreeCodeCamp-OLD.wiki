@@ -10,6 +10,7 @@ And there are two ways to access the values.
 1. Using dot `.`
 2. Using bracket `[]`
 
+## Using Dot
 The `.` dot is used for when you know the key or property name.
 
 ```js
@@ -32,7 +33,7 @@ var agent = {
   lastName: "Bourne"
 };
 ```
-##### Using Brackets
+### Using Brackets
 ###### First method
 The first one is like the dot `.` notation
 
