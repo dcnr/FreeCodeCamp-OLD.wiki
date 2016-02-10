@@ -52,7 +52,7 @@ var result = agent[property]; // result is now Jason
 Note that there are no `""` around `property`. This signifies that `property` is a variable and its "contents" will be used as the property name to look up in your object.
 
 ### A Little More Complex Structure
-Since you can nest objects, you can also access them the same way.
+Since you can nest objects (with arrays too), you can also access them the same way.
 
 ```js
 var backpack = {
