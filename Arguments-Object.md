@@ -86,7 +86,7 @@ an array, but is not an array*. It acts like an array in that you can use the
 bracket notation to access its elements and that it has a `length` property but
 it does not have any array methods (like `.map`, `.reduce`, etc).
 
-*So we know it likes an array but what is the arguments object really?*
+*So we know it is like an array but what is the arguments object really?*
 
 The arguments object contains **all** the arguments you passed on to our function.
 **_And it is automatically created for you._**
