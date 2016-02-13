@@ -20,7 +20,7 @@ And it will return
 My name is John Roe.
 ```
 
-The parameters we passed to `say()` are mapped like so:
+The arguments we passed to `say()` are mapped like so:
 
 ```js
 function say(firstname, lastname) { return "My ..." /* etc */ }
