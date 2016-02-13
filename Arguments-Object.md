@@ -211,7 +211,7 @@ function myFunc() {
   insideMyFunc("hello", "world"); // call insideMyFunc
 }
 
-myFunc([1, 2, 3], [4, 5, 6]);
+myFunc([1, 2, 3], [4, 5, 6]); // call myFunc
 ```
 
 This applies to all functions, including the functions like array methods.
