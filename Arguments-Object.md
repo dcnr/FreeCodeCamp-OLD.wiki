@@ -39,7 +39,7 @@ lastName // is Roe
 
 return "My name is " + firstName + " " + lastName + ".";
 // becomes
-return return "My name is " + "John" + " " + "Roe" + ".";
+return "My name is " + "John" + " " + "Roe" + ".";
 ```
 
 This is how we usually use our functions. But what if we wanted to "send more data" to our function? What if for example, we also wanted to say our favorite color?
