@@ -2,7 +2,7 @@ Objects are just a collection of key(or property)/value pairs.
 
 ```js
 var myObj = {
-  key : "value",
+  key : 'value',
 };
 ```
 And there are two ways to access the values.
@@ -15,8 +15,8 @@ The `.` dot is used for when you know the key or property name.
 
 ```js
 var agent = {
-  firstName: "Jason",
-  lastName: "Bourne"
+  firstName: 'Jason',
+  lastName: 'Bourne'
 };
 
 // to get Jason
@@ -31,8 +31,8 @@ There are two ways to use the `[]` for accessing object property. Using the same
 
 ```js
 var agent = {
-  firstName: "Jason",
-  lastName: "Bourne"
+  firstName: 'Jason',
+  lastName: 'Bourne'
 };
 ```
 
@@ -41,21 +41,21 @@ The first one is like the dot `.` notation
 
 ```js
 // to get Jason
-var result = agent["firstName"]; // result is now Jason
+var result = agent['firstName']; // result is now Jason
 ```
-Note how the property name is in `""`. `"firstName"` is used as string literal, and is the same as `agent.firstName`.
+Note how the property name is in `''`. `'firstName'` is used as string literal, and is the same as `agent.firstName`.
 
 #### Second method
 The second method is to use the `[]` with a variable.
 
 ```js
-var property = "lastName";
+var property = 'lastName';
 var result = agent[property]; // result is now Bourne
 
-property = "firstName";
+property = 'firstName';
 var result = agent[property]; // result is now Jason
 ```
-Note that there are no `""` around `property`. This signifies that `property` is a variable and its "contents" will be used as the property name to look up in your object.
+Note that there are no `''` around `property`. This signifies that `property` is a variable and its 'contents' will be used as the property name to look up in your object.
 
 -------
 ### A Little More Complex Structure
@@ -77,19 +77,25 @@ var backpack = {
 };
 
 /* dot notation */
-backpack.food.candies[2]; // "Toffee"
+backpack.food.candies[2]; // 'Toffee'
+backpack.clothes[2].Underpants[2]; // 'Thongs'
+
 
 /* bracket with string literal */
-backpack["clothes"][2]["Underpants"][2]; // "Thongs"
+backpack['food']['candies'][2]; // 'Toffee'
+backpack['clothes'][2]['Underpants'][2]; // 'Thongs'
+
 
 /* bracket with variables */
-var item = "food";
-var type = "fruits";
+var item = 'food';
+var type = 'fruits';
 
 backpack[item][type]; // ['Apple', 'Persimmon', 'Gooseberry']
+backpack[item][type][0]; // 'Apple'
 
-item = "clothes";
-type = "Underpants";
+item = 'clothes';
+type = 'Underpants';
 
 backpack[item][2][type]; // ['Boxers', 'Briefs', 'Thongs']
+backpack[item][2][type][1]; // 'Briefs'
 ```
