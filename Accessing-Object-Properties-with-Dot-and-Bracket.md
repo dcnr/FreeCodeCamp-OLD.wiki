@@ -43,7 +43,7 @@ The first one is like the dot `.` notation
 // to get Jason
 var result = agent['firstName']; // result is now Jason
 ```
-Note how the property name is in `''`. `'firstName'` is used as string literal, and is the same as `agent.firstName`.
+Note how the property name is in `''`. `'firstName'` is used as string literal, and is the same as `agent.firstName`. (You know the name of the property, which is `firstName` in this case)
 
 #### Second method
 The second method is to use the `[]` with a variable.
