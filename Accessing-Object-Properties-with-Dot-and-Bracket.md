@@ -5,59 +5,42 @@ var myObj = {
   key : 'value',
 };
 ```
-And there are two ways to access the values.
 
-1. Using dot `.`
-2. Using bracket `[]`
+####Two ways to access object values through properties. `.` and `[]`
 
-## Using Dot
-The `.` dot is used for when you know the key or property name.
-
+Example Object:
 ```js
 var agent = {
-  firstName: 'Jason',
-  lastName: 'Bourne'
-};
-
-// to get Jason
-var result = agent.firstName; // result is now Jason
-
-// to get Bourne
-var result = agent.lastName;  // result is now Bourne
-```
-
-### Using Brackets
-There are two ways to use the `[]` for accessing object property. Using the same object:
-
-```js
-var agent = {
-  firstName: 'Jason',
-  lastName: 'Bourne'
+  firstName = "Jason",
+  lastName = "Bourne"
 };
 ```
-
-#### First method
-The first one is like the dot `.` notation
-
+------------------
+####Using the Dot `.`
+You use `.` if you know and want to use the property name.
 ```js
-// to get Jason
-var result = agent['firstName']; // result is now Jason
+var result = agent.firstName; // result is Jason
 ```
-Note how the property name is in `''`. `'firstName'` is used as string literal, and is the same as `agent.firstName`. (In this case. you know the name of the property, which for this example is `firstName`)
-
-You can also use double quotes `""` instead of single quotes `''`.
-
-#### Second method
-The second method is to use the `[]` with a variable.
-
+------------------
+####Using the `[]`
+There are two ways to use `[]`
+* First one is like the `.` where you use the literal property name
 ```js
-var property = 'lastName';
-var result = agent[property]; // result is now Bourne
-
-property = 'firstName';
-var result = agent[property]; // result is now Jason
+var result = agent["firstName"]; // result is Jason
 ```
-Note that there are no `''` around `property`. This signifies that `property` is a variable and its 'value' will be used as the property name to look up in your object.
+Notice that the `firstName` is quoted so it's a string.
+* The second way is with variables.
+```js
+var propertyIWant = 'lastName';
+var result = agent[propertyIWant];
+```
+Here instead of directly putting the property we want, we are assigning
+it to a variable first. Note that in `agent[propertyIWant]`, `propertyIWant`
+is not quoted so it is treated as a variable.
+
+------------------
+The `[]` is also used if your property name is not a valid variable name.
+For example it has spaces or starts with a number.
 
 -------
 ### A Little More Complex Structure
